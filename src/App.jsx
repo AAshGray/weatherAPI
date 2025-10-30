@@ -15,7 +15,7 @@ export default function App() {
     try {
       fetch('https://restcountries.com/v3.1/all?fields=cca2')
         .then(res => res.json())
-        .then(data => setCodes(data.map(c=> c.cc2)))
+        .then(data => setCodes(data.map(c => c.cca2)))
     } catch (error) {
      console.log(error);
     }
@@ -48,11 +48,12 @@ export default function App() {
         value={selected}               
         onChange={(event) => setSelected(event.target.value)}
       >
-        {(codes || []).map((el) => (
-          <option key={el} value={el}>
-            {el}
-          </option>
-        ))}
+      {(codes || []).map((el) => (
+        <option key={el} value={el}>
+          {el}
+        </option>
+      ))}
+
       </select>
     </label>
       <button type="submit"></button>
