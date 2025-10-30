@@ -6,9 +6,9 @@ export default function CurrencyName(prop) {
     })
 
     return (
-        <>
-            <h3>Currencies</h3>
+        <div className="currency-container">
+            <h3>Currencies: </h3>
             {currencies}
-        </>
+        </div>
     )
 }

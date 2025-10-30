@@ -2,7 +2,7 @@ export default function Header() {
     return(
         <>
             <header>
-                <p>Country API</p>
+                <p>Country Currency API</p>
             </header>
         </>
     )

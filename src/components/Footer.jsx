@@ -2,7 +2,7 @@ export default function Footer() {
     return(
         <>
             <footer>
-                <p>API by Brady and Rudolf</p>
+                <p>API by Ash and Matthew</p>
             </footer>
         </>
     )
